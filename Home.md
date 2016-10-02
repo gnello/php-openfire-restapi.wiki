@@ -3,3 +3,4 @@ Welcome to the **php-openfire-restapi** wiki!
 
 ## Documentation
 - [[User related REST Endpoints|User-related-REST-Endpoints]] &mdash; Manage users.
+- [[Group related REST Endpoints|Group-related-REST-Endpoints]] &mdash; Manage groups.
