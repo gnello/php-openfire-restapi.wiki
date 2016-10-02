@@ -9,6 +9,7 @@
 - [Delete a user from a groups](#delete-a-user-from-a-groups) &mdash; Remove a user from a groups
 - [Delete a user from a group](#delete-a-user-from-a-group) &mdash; Remove a user from a group
 - [Lockout a user](#lockout-a-user) &mdash; Lockout/ban the user from the chat server
+- [Unlock a user](#unlock-a-user) &mdash; Unlock/unban the user
 
 ## Retrieve users
 Get all or filtered users.
@@ -165,4 +166,17 @@ public function lockoutUser($username)
 Usage
 ```php
 $result = $api->Users()->lockoutUser('brad');
+```
+
+## Unlock a user
+Unlock / unban the user.
+
+Method signature
+```php
+public function unlockUser($username)
+```
+
+Usage
+```php
+$result = $api->Users()->unlockUser('brad');
 ```
