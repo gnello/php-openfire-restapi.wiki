@@ -38,7 +38,7 @@ public function createSystemProperty($propertyName, $propertyValue)
 ```
 Usage
 ```php
-$result = $api->System()->createSystemProperty('property_test', 'test_ok');
+$result = $api->System()->createSystemProperty('test.result', 'ok');
 ```
 
 ## Delete a system property
