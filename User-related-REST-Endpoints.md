@@ -7,6 +7,7 @@
 - [Add user to groups](#add-user-to-groups) &mdash; Add user to groups
 - [Add user to group](#add-user-to-group) &mdash; Add user to group
 - [Delete a user from a groups](#delete-a-user-from-a-groups) &mdash; Remove a user from a groups
+- [Delete a user from a group](#delete-a-user-from-a-group) &mdash; Remove a user from a group
 
 ## Retrieve users
 Get all or filtered users.
@@ -137,4 +138,17 @@ Usage
 ```php
 $groups = array('married', 'smokers');
 $result = $api->Users()->deleteUserFromGroups('angelina', groups);
+```
+
+## Delete a user from a group
+Remove a user from a group.
+
+Method signature
+```php
+public function deleteUserFromGroup($username, $groupName)
+```
+
+Usage
+```php
+$result = $api->Users()->deleteUserFromGroups('angelina', 'young');
 ```
