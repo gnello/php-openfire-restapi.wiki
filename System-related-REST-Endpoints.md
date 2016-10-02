@@ -8,11 +8,11 @@
 ## Retrieve all system properties
 Get all system properties.
 
-Method signature
+#### Method signature
 ```php
 public function retrieveAllSystemProperties()
 ```
-Usage
+#### Usage
 ```php
 $result = $api->System()->retrieveAllSystemProperties();
 ```
@@ -20,11 +20,11 @@ $result = $api->System()->retrieveAllSystemProperties();
 ## Retrieve system property
 Get information over specific system property.
 
-Method signature
+#### Method signature
 ```php
 public function retrieveSystemProperty($propertyName)
 ```
-Usage
+#### Usage
 ```php
 $result = $api->System()->retrieveSystemProperty('xmpp.domain');
 ```
@@ -32,11 +32,11 @@ $result = $api->System()->retrieveSystemProperty('xmpp.domain');
 ## Create a system property
 Create a system property.
 
-Method signature
+#### Method signature
 ```php
 public function createSystemProperty($propertyName, $propertyValue)
 ```
-Usage
+#### Usage
 ```php
 $result = $api->System()->createSystemProperty('test.result', 'ok');
 ```
@@ -44,11 +44,11 @@ $result = $api->System()->createSystemProperty('test.result', 'ok');
 ## Delete a system property
 Delete a system property.
 
-Method signature
+#### Method signature
 ```php
 public function deleteSystemProperty($propertyName)
 ```
-Usage
+#### Usage
 ```php
 $result = $api->System()->deleteSystemProperty('property_test');
 ```
@@ -56,11 +56,11 @@ $result = $api->System()->deleteSystemProperty('property_test');
 ## Update a system property
 Update a system property.
 
-Method signature
+#### Method signature
 ```php
 public function updateSystemProperty($currentPropertyName, $propertyName, $propertyValue)
 ```
-Usage
+#### Usage
 ```php
 $result = $api->System()->updateSystemProperty('xmpp.auth.anonymous', 'xmpp.auth.anonymous', 'false');
 ```
@@ -68,11 +68,11 @@ $result = $api->System()->updateSystemProperty('xmpp.auth.anonymous', 'xmpp.auth
 ## Retrieve concurrent sessions
 Get count of concurrent sessions.
 
-Method signature
+#### Method signature
 ```php
 public function retrieveConcurrentSessions()
 ```
-Usage
+#### Usage
 ```php
 $result = $api->System()->retrieveConcurrentSessions();
 ```
