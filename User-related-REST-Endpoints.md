@@ -18,10 +18,11 @@
 ## Retrieve users
 Get all or filtered users.
 
-Method signature
+#### Method signature
 ```php
 public function retrieveUsers($search = null, $propertyKey = null, $propertyValue = null)
 ```
+#### Usage
 You can retrieve all users in this way
 ```php
 $result = $api->Users()->retrieveUsers();
@@ -44,11 +45,11 @@ $result = $api->Users()->retrieveUsers(null, 'age', 35);
 ## Retrieve a user
 Get information over a specific user.
 
-Method signature
+#### Method signature
 ```php
 public function retrieveUser($username)
 ```
-Usage
+#### Usage
 ```php
 $result = $api->Users()->retrieveUser('angelina');
 ```
@@ -56,11 +57,11 @@ $result = $api->Users()->retrieveUser('angelina');
 ## Create a user
 Create a new user.
 
-Method signature
+#### Method signature
 ```php
 public function createUser($username, $password, $name = null, $email = null, $properties = array())
 ```
-Usage
+#### Usage
 ```php
 $properties = array('height' => '169', 'weight' => '40', 'married' => 'yes');
 $result = $api->Users()->createUser('angelina', '123456', 'Angelina Jolie', 'angelinaj@test.com', $properties);
@@ -69,11 +70,11 @@ $result = $api->Users()->createUser('angelina', '123456', 'Angelina Jolie', 'ang
 ## Delete a user
 Delete a user.
 
-Method signature
+#### Method signature
 ```php
 public function deleteUser($username)
 ```
-Usage
+#### Usage
 ```php
 $result = $api->Users()->deleteUser('brad');
 ```
@@ -81,12 +82,11 @@ $result = $api->Users()->deleteUser('brad');
 ## Update a User
 Update/rename a user.
 
-Method signature
+#### Method signature
 ```php
 public function updateUser($username, $password, $name = null, $email = null, $properties = array())
 ```
-
-Usage
+#### Usage
 ```php
 $properties = array('married' => 'no');
 $result = $api->Users()->createUser('angelina', '123456', null, null, $properties);
@@ -95,12 +95,11 @@ $result = $api->Users()->createUser('angelina', '123456', null, null, $propertie
 ## Retrieve all user groups
 Get group names of a specific user.
 
-Method signature
+#### Method signature
 ```php
 public function retrieveAllUserGroups($username)
 ```
-
-Usage
+#### Usage
 ```php
 $result = $api->Users()->retrieveAllUserGroups('angelina');
 ```
@@ -108,12 +107,11 @@ $result = $api->Users()->retrieveAllUserGroups('angelina');
 ## Add user to groups
 Add user to a groups.
 
-Method signature
+#### Method signature
 ```php
 public function addUserToGroups($username, $groupname)
 ```
-
-Usage
+#### Usage
 ```php
 $groups = array('women', 'celebrity');
 $result = $api->Users()->addUserToGroups('angelina', $groups);
@@ -122,12 +120,11 @@ $result = $api->Users()->addUserToGroups('angelina', $groups);
 ## Add user to group
 Add user to a group.
 
-Method signature
+#### Method signature
 ```php
 public function addUserToGroup($username, $groupName)
 ```
-
-Usage
+#### Usage
 ```php
 $result = $api->Users()->addUserToGroups('angelina', 'divorced');
 ```
@@ -135,12 +132,11 @@ $result = $api->Users()->addUserToGroups('angelina', 'divorced');
 ## Delete a user from a groups
 Remove a user from a groups.
 
-Method signature
+#### Method signature
 ```php
 public function deleteUserFromGroups($username, $groupname)
 ```
-
-Usage
+#### Usage
 ```php
 $groups = array('married', 'smokers');
 $result = $api->Users()->deleteUserFromGroups('angelina', groups);
@@ -149,12 +145,11 @@ $result = $api->Users()->deleteUserFromGroups('angelina', groups);
 ## Delete a user from a group
 Remove a user from a group.
 
-Method signature
+#### Method signature
 ```php
 public function deleteUserFromGroup($username, $groupName)
 ```
-
-Usage
+#### Usage
 ```php
 $result = $api->Users()->deleteUserFromGroup('angelina', 'young');
 ```
@@ -166,8 +161,7 @@ Method signature
 ```php
 public function lockoutUser($username)
 ```
-
-Usage
+#### Usage
 ```php
 $result = $api->Users()->lockoutUser('brad');
 ```
@@ -175,12 +169,11 @@ $result = $api->Users()->lockoutUser('brad');
 ## Unlock a user
 Unlock / unban the user.
 
-Method signature
+#### Method signature
 ```php
 public function unlockUser($username)
 ```
-
-Usage
+#### Usage
 ```php
 $result = $api->Users()->unlockUser('brad');
 ```
@@ -188,12 +181,11 @@ $result = $api->Users()->unlockUser('brad');
 ## Retrieve user roster
 Get roster entries (buddies) from a specific user.
 
-Method signature
+#### Method signature
 ```php
 public function retrieveUserRoster($username)
 ```
-
-Usage
+#### Usage
 ```php
 $result = $api->Users()->retrieveUserRoster('angelina');
 ```
@@ -201,12 +193,11 @@ $result = $api->Users()->retrieveUserRoster('angelina');
 ## Create a user roster entry
 Add a new roster entry to a user.
 
-Method signature
+#### Method signature
 ```php
 public function createUserRosterEntry($username, $jid, $nickname = null, $subscriptionType = SubscriptionType::BOTH, $groups)
 ```
-
-Usage
+#### Usage
 ```php
 $result = $api->Users()->createUserRosterEntry('brad', 'george', 'George Clooney', SubscriptionType::BOTH, array('friends'));
 ```
@@ -214,12 +205,11 @@ $result = $api->Users()->createUserRosterEntry('brad', 'george', 'George Clooney
 ## Delete a user roster entry
 Remove a roster entry from a user.
 
-Method signature
+#### Method signature
 ```php
 public function deleteUserRosterEntry($username, $jid)
 ```
-
-Usage
+#### Usage
 ```php
 $result = $api->Users()->deleteUserRosterEntry('angelina', 'george');
 ```
@@ -227,12 +217,11 @@ $result = $api->Users()->deleteUserRosterEntry('angelina', 'george');
 ## Update a user roster entry
 Update a roster entry.
 
-Method signature
+#### Method signature
 ```php
 public function updateUserRosterEntry($username, $jid, $nickname = null, $subscriptionType = SubscriptionType::BOTH, $groups)
 ```
-
-Usage
+#### Usage
 ```php
 $result = $api->Users()->createUserRosterEntry('angelina', 'george', 'George Clooney', SubscriptionType::NONE, array('acquaintances'));
 ```
