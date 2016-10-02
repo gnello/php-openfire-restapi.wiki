@@ -5,11 +5,11 @@
 ## Retrieve all user session
 Get all user sessions.
 
-### Method signature
+#### Method signature
 ```php
 public function retrieveAllUserSession()
 ```
-### Usage
+#### Usage
 ```php
 $result = $api->Sessions()->retrieveAllUserSession();
 ```
@@ -17,11 +17,11 @@ $result = $api->Sessions()->retrieveAllUserSession();
 ## Retrieve the user sessions
 Get sessions from a user.
 
-### Method signature
+#### Method signature
 ```php
 public function retrieveUserSessions($username)
 ```
-### Usage
+#### Usage
 ```php
 $result = $api->Sessions()->retrieveUserSessions('angelina');
 ```
@@ -29,11 +29,11 @@ $result = $api->Sessions()->retrieveUserSessions('angelina');
 ## Close all user sessions
 Close/kick sessions from a user.
 
-### Method signature
+#### Method signature
 ```php
 public function closeAllUserSessions($username)
 ```
-### Usage
+#### Usage
 ```php
 $result = $api->Sessions()->closeAllUserSessions('brad');
 ```
