@@ -1,5 +1,5 @@
 ## Send a broadcast message
-Send a broadcast/server message to all online users
+Send a broadcast/server message to all online users.
 
 Method signature
 ```php
