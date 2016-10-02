@@ -7,11 +7,11 @@
 ## Retrieve all groups
 Get all groups.
 
-Method signature
+#### Method signature
 ```php
 public function retrieveAllGroups()
 ```
-Usage
+#### Usage
 ```php
 $result = $api->Groups()->retrieveAllGroups();
 ```
@@ -19,11 +19,11 @@ $result = $api->Groups()->retrieveAllGroups();
 ## Retrieve a group
 Get information over specific group.
 
-Method signature
+#### Method signature
 ```php
 public function retrieveGroup($groupName)
 ```
-Usage
+#### Usage
 ```php
 $result = $api->Groups()->retrieveGroup('celebrities');
 ```
@@ -31,11 +31,11 @@ $result = $api->Groups()->retrieveGroup('celebrities');
 ## Create a group
 Create a new group.
 
-Method signature
+#### Method signature
 ```php
 public function createGroup($name, $description)
 ```
-Usage
+#### Usage
 ```php
 $result = $api->Groups()->createGroup('vip', 'very important person');
 ```
@@ -43,11 +43,11 @@ $result = $api->Groups()->createGroup('vip', 'very important person');
 ## Delete a group
 Delete a group.
 
-Method signature
+#### Method signature
 ```php
 public function deleteGroup($groupName)
 ```
-Usage
+#### Usage
 ```php
 $result = $api->Groups()->deleteGroup('vip');
 ```
@@ -55,11 +55,11 @@ $result = $api->Groups()->deleteGroup('vip');
 ## Update a group
 Update/overwrite a group.
 
-Method signature
+#### Method signature
 ```php
 public function updateGroup($groupName, $name, $description)
 ```
-Usage
+#### Usage
 ```php
 $result = $api->Groups()->updateGroup('vip', 'celebrities', 'very important person');
 ```
