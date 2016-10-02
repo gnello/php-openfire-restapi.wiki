@@ -1,7 +1,8 @@
-- [Retrieve users](#retrieve-users)
-- [Retrieve a user](#retrieve-a-user)
-- [Create a user](#create-a-user)
-- [Delete a user](#delete-a-user)
+- [Retrieve users](#retrieve-users) &mdash; Get all or filtered users
+- [Retrieve a user](#retrieve-a-user) &mdash; Get information over a specific user
+- [Create a user](#create-a-user) &mdash; Create a new user
+- [Delete a user](#delete-a-user) &mdash; Delete a user
+- [Update a user](#update-a-user) &mdash; Update/rename a user
 
 ## Retrieve users
 Get all or filtered users.
@@ -30,7 +31,7 @@ $result = $api->Users()->retrieveUsers(null, 'age', 35);
 ```
 
 ## Retrieve a user
-Get information over a specific user
+Get information over a specific user.
 
 Method signature
 ```php
@@ -42,7 +43,7 @@ $result = $api->Users()->retrieveUser('luca');
 ```
 
 ## Create a user
-Create a new user
+Create a new user.
 
 Method signature
 ```php
@@ -50,12 +51,12 @@ public function createUser($username, $password, $name = null, $email = null, $p
 ```
 Usage
 ```php
-$properties = array('height' => '169', 'weight' => '40');
+$properties = array('height' => '169', 'weight' => '40', 'married' => 'yes');
 $result = $api->Users()->createUser('angelina', '123456', 'Angelina Jolie', 'angelinaj@test.com', $properties);
 ```
 
 ## Delete a user
-Delete a user
+Delete a user.
 
 Method signature
 ```php
@@ -64,4 +65,18 @@ public function deleteUser($username)
 Usage
 ```php
 $result = $api->Users()->deleteUser('brad');
+```
+
+## Update a User
+Update/rename a user.
+
+Method signature
+```php
+public function updateUser($username, $password, $name = null, $email = null, $properties = array())
+```
+
+Usage
+```php
+$properties = array('married' => 'no');
+$result = $api->Users()->createUser('angelina', '123456', null, null, $properties);
 ```
