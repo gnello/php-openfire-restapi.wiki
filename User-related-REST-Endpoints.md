@@ -134,7 +134,7 @@ public function deleteUserFromGroups($username, $groupname)
 ```
 
 Usage
-$groups = array('married', 'smokers');
 ```php
+$groups = array('married', 'smokers');
 $result = $api->Users()->deleteUserFromGroups('angelina', groups);
 ```
