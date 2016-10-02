@@ -4,6 +4,7 @@
 - [Delete a user](#delete-a-user) &mdash; Delete a user
 - [Update a user](#update-a-user) &mdash; Update/rename a user
 - [Retrieve all user groups](retrieve-all-user-groups) &mdash; Get group names of a specific user
+- [Add user to groups](add-user-to-groups) &mdash; Add user to groups
 
 ## Retrieve users
 Get all or filtered users.
