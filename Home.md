@@ -3,6 +3,7 @@ Welcome to the **php-openfire-restapi** wiki!
 
 ## Documentation
 - [[User related REST Endpoints|User-related-REST-Endpoints]] &mdash; Manage users.
+- [[System related REST Endpoints|System-related-REST-Endpoints]] &mdash; Manage system properties.
 - [[Group related REST Endpoints|Group-related-REST-Endpoints]] &mdash; Manage groups.
 - [[Session related REST Endpoints|Session-related-REST-Endpoints]] &mdash; Manage sessions.
 - [[Message related REST Endpoints|Message-related-REST-Endpoints]] &mdash; Send messages.
