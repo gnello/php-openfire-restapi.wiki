@@ -3,6 +3,7 @@
 - [Create a user](#create-a-user) &mdash; Create a new user
 - [Delete a user](#delete-a-user) &mdash; Delete a user
 - [Update a user](#update-a-user) &mdash; Update/rename a user
+- [Retrieve all user groups](retrieve-all-user-groups) &mdash; Get group names of a specific user
 
 ## Retrieve users
 Get all or filtered users.
@@ -39,7 +40,7 @@ public function retrieveUser($username)
 ```
 Usage
 ```php
-$result = $api->Users()->retrieveUser('luca');
+$result = $api->Users()->retrieveUser('angelina');
 ```
 
 ## Create a user
@@ -79,4 +80,31 @@ Usage
 ```php
 $properties = array('married' => 'no');
 $result = $api->Users()->createUser('angelina', '123456', null, null, $properties);
+```
+
+## Retrieve all user groups
+Get group names of a specific user.
+
+Method signature
+```php
+public function retrieveAllUserGroups($username)
+```
+
+Usage
+```php
+$result = $api->Users()->retrieveAllUserGroups('angelina');
+```
+
+## Add user to groups
+Add user to a groups.
+
+Method signature
+```php
+public function addUserToGroups($username, $groupname)
+```
+
+Usage
+```php
+$groups = array('women', 'celebrity');
+$result = $api->Users()->addUserToGroups('angelina', groups);
 ```
