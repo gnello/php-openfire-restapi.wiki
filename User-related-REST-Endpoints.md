@@ -1,6 +1,7 @@
 - [Retrieve users](#retrieve-users)
 - [Retrieve a user](#retrieve-a-user)
 - [Create a user](#create-a-user)
+- [Delete a user](#delete-a-user)
 
 ## Retrieve users
 Get all or filtered users.
@@ -51,4 +52,16 @@ Usage
 ```php
 $properties = array('height' => '169', 'weight' => '40');
 $result = $api->Users()->createUser('angelina', '123456', 'Angelina Jolie', 'angelinaj@test.com', $properties);
+```
+
+## Delete a user
+Delete a user
+
+Method signature
+```php
+public function deleteUser($username)
+```
+Usage
+```php
+$result = $api->Users()->deleteUser('brad');
 ```
