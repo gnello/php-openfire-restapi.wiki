@@ -5,6 +5,8 @@
 - [Update a user](#update-a-user) &mdash; Update/rename a user
 - [Retrieve all user groups](#retrieve-all-user-groups) &mdash; Get group names of a specific user
 - [Add user to groups](#add-user-to-groups) &mdash; Add user to groups
+- [Add user to group](#add-user-to-group) &mdash; Add user to group
+- [Delete a user from a groups](#delete-a-user-from-a-groups) &mdash; Remove a user from a groups
 
 ## Retrieve users
 Get all or filtered users.
@@ -107,5 +109,32 @@ public function addUserToGroups($username, $groupname)
 Usage
 ```php
 $groups = array('women', 'celebrity');
-$result = $api->Users()->addUserToGroups('angelina', groups);
+$result = $api->Users()->addUserToGroups('angelina', $groups);
+```
+
+## Add user to group
+Add user to a group.
+
+Method signature
+```php
+public function addUserToGroup($username, $groupName)
+```
+
+Usage
+```php
+$result = $api->Users()->addUserToGroups('angelina', 'divorced');
+```
+
+## Delete a user from a groups
+Remove a user from a groups.
+
+Method signature
+```php
+public function deleteUserFromGroups($username, $groupname)
+```
+
+Usage
+$groups = array('married', 'smokers');
+```php
+$result = $api->Users()->deleteUserFromGroups('angelina', groups);
 ```
