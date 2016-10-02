@@ -10,6 +10,10 @@
 - [Delete a user from a group](#delete-a-user-from-a-group) &mdash; Remove a user from a group
 - [Lockout a user](#lockout-a-user) &mdash; Lockout/ban the user from the chat server
 - [Unlock a user](#unlock-a-user) &mdash; Unlock/unban the user
+- [Retrieve user roster](#retrieve-user-roster) &mdash; Get roster entries from a specific user
+- [Create a user roster entry](#create-a-user-roster-entry) &mdash; Add a new roster entry to a user
+- [Delete a user roster entry](#delete-a-user-roster-entry) &mdash; Remove a roster entry from a user
+- [Update a user roster entry](#update-a-user-roster-entry) &mdash; Update a roster entry
 
 ## Retrieve users
 Get all or filtered users.
@@ -179,4 +183,56 @@ public function unlockUser($username)
 Usage
 ```php
 $result = $api->Users()->unlockUser('brad');
+```
+
+## Retrieve user roster
+Get roster entries (buddies) from a specific user.
+
+Method signature
+```php
+public function retrieveUserRoster($username)
+```
+
+Usage
+```php
+$result = $api->Users()->retrieveUserRoster('angelina');
+```
+
+## Create a user roster entry
+Add a new roster entry to a user.
+
+Method signature
+```php
+public function createUserRosterEntry($username, $jid, $nickname = null, $subscriptionType = SubscriptionType::BOTH, $groups)
+```
+
+Usage
+```php
+$result = $api->Users()->createUserRosterEntry('brad', 'george', 'George Clooney', SubscriptionType::BOTH, array('friends'));
+```
+
+## Delete a user roster entry
+Remove a roster entry from a user.
+
+Method signature
+```php
+public function deleteUserRosterEntry($username, $jid)
+```
+
+Usage
+```php
+$result = $api->Users()->deleteUserRosterEntry('angelina', 'george');
+```
+
+## Update a user roster entry
+Update a roster entry.
+
+Method signature
+```php
+public function updateUserRosterEntry($username, $jid, $nickname = null, $subscriptionType = SubscriptionType::BOTH, $groups)
+```
+
+Usage
+```php
+$result = $api->Users()->createUserRosterEntry('angelina', 'george', 'George Clooney', SubscriptionType::NONE, array('acquaintances'));
 ```
