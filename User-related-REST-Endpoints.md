@@ -1,5 +1,7 @@
 ## Retrieve users
-method signature
+Endpoint to get all or filtered users.
+
+Method signature
 ```php
 public function retrieveUsers($search = null, $propertyKey = null, $propertyValue = null)
 ```
@@ -20,4 +22,16 @@ $result = $api->Users()->retrieveUsers(null, 'age');
 
 //retrieve all users who are 35 years old
 $result = $api->Users()->retrieveUsers(null, 'age', 35);
+```
+
+## Retrieve a user
+Endpoint to get information over a specific user
+
+Method signature
+```php
+public function retrieveUser($username)
+```
+Usage
+```php
+$result = $api->Users()->retrieveUser('luca');
 ```
