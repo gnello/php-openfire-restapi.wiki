@@ -1,7 +1,8 @@
 - [Retrieve all groups](#retrieve-all-groups) &mdash; Get all groups
 - [Retrieve a group](#retrieve-a-group) &mdash; Get information over specific group
-- [Create a group](#create-a-groups) &mdash; Create a new group
+- [Create a group](#create-a-group) &mdash; Create a new group
 - [Delete a group](#delete-a-group) &mdash; Delete a group
+- [Update a group](#update-a-group) &mdash; Update/overwrite a group
 
 ## Retrieve all groups
 Get all groups.
