@@ -1,5 +1,9 @@
+- [Retrieve users](#retrieve-users)
+- [Retrieve a user](#retrieve-a-user)
+- [Create a user](#create-a-user)
+
 ## Retrieve users
-Endpoint to get all or filtered users.
+Get all or filtered users.
 
 Method signature
 ```php
@@ -25,7 +29,7 @@ $result = $api->Users()->retrieveUsers(null, 'age', 35);
 ```
 
 ## Retrieve a user
-Endpoint to get information over a specific user
+Get information over a specific user
 
 Method signature
 ```php
@@ -34,4 +38,17 @@ public function retrieveUser($username)
 Usage
 ```php
 $result = $api->Users()->retrieveUser('luca');
+```
+
+## Create a user
+Create a new user
+
+Method signature
+```php
+public function createUser($username, $password, $name = null, $email = null, $properties = array())
+```
+Usage
+```php
+$properties = array('height' => '169', 'weight' => '40');
+$result = $api->Users()->createUser('angelina', '123456', 'Angelina Jolie', 'angelinaj@test.com', $properties);
 ```
