@@ -1,4 +1,5 @@
-## Documentation
+## Documentation  
+[[Home|]]
 ### Endpoints
 [[User related REST Endpoints|User-related-REST-Endpoints]]  
 [[Chat room related REST Endpoints|Chat-room-related-REST-Endpoints]]  
