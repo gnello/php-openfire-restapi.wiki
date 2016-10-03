@@ -68,6 +68,7 @@ public function createChatRoom(Payloads\ChatRoomPayload $payload)
 #### Usage
 ```php
 $payload = new \Gnello\OpenFireRestAPI\Payload\ChatRoom();
+
 $payload->setRoomName('myfirstchatroom');
 $payload->setNaturalName('my_first_chat_room');
 $payload->setDescription('This is my first chat room!');
@@ -76,6 +77,7 @@ $payload->setOutcastGroups(array('outcast1','outcast2'));
 $payload->setCanAnyoneDiscoverJID(false);
 $payload->setCanOccupantsChangeSubject(false);
 $payload->setPassword('12345');
+
 $result = $api->ChatRooms()->createChatRoom(payload);
 ```
 
@@ -101,6 +103,7 @@ public function updateChatRoom($roomName, Payloads\ChatRoomPayload $payload)
 #### Usage
 ```php
 $payload = new \Gnello\OpenFireRestAPI\Payload\ChatRoom();
+
 $payload->setRoomName('myfirstchatroom_modified');
 $payload->setNaturalName('my_first_chat_room_modified');
 $payload->setDescription('This is my first chat room modified!');
@@ -109,6 +112,7 @@ $payload->setOutcastGroups(array('outcast1','outcast2'));
 $payload->setCanAnyoneDiscoverJID(true);
 $payload->setCanOccupantsChangeSubject(true);
 $payload->setPassword('12345');
+
 $result = $api->ChatRooms()->updateChatRoom('myfirstchatroom', payload);
 ```
 
