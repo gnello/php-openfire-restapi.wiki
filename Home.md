@@ -2,6 +2,7 @@ Welcome to the **php-openfire-restapi** wiki!
 **php-openfire-restapi** is a client to administrate Openfire with PHP.
 
 ## Documentation
+### Endpoints
 - [[User related REST Endpoints|User-related-REST-Endpoints]] &mdash; Manage users.
 - [[Chat room related REST Endpoints|Chat-room-related-REST-Endpoints]] &mdash; Manage chat rooms.
 - [[System related REST Endpoints|System-related-REST-Endpoints]] &mdash; Manage system properties.
