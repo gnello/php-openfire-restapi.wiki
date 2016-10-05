@@ -84,12 +84,12 @@ Update/rename a user.
 
 #### Method signature
 ```php
-public function updateUser($username, $password, $name = null, $email = null, $properties = array())
+public function updateUser($currentUsername, $username, $password, $name = null, $email = null, $properties = array())
 ```
 #### Usage
 ```php
 $properties = array('married' => 'no');
-$result = $api->Users()->createUser('angelina', '123456', null, null, $properties);
+$result = $api->Users()->updateUser('angelina', 'angelina', '123456', null, null, $properties);
 ```
 
 ## Retrieve all user groups
