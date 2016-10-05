@@ -15,7 +15,7 @@ Get all chat rooms.
 
 #### Method signature
 ```php
-public function retrieveAllChatRooms()
+public function retrieveAllChatRooms($servicename = 'conference', $type = 'public', $search = null)
 ```
 #### Usage
 ```php
@@ -27,7 +27,7 @@ Get information over specific chat room.
 
 #### Method signature
 ```php
-public function retrieveChatRoom($roomName)
+public function retrieveChatRoom($roomName, $servicename = 'conference')
 ```
 #### Usage
 ```php
@@ -39,7 +39,7 @@ Get all participants with a role of specified room.
 
 #### Method signature
 ```php
-public function retrieveChatRoomParticipants($roomName)
+public function retrieveChatRoomParticipants($roomName, $servicename = 'conference')
 ```
 #### Usage
 ```php
@@ -51,7 +51,7 @@ Get all occupants (all roles/affiliations) of a specified room.
 
 #### Method signature
 ```php
-public function retrieveChatRoomOccupants($roomName)
+public function retrieveChatRoomOccupants($roomName, $servicename = 'conference')
 ```
 #### Usage
 ```php
@@ -63,7 +63,7 @@ Create a new chat room.
 
 #### Method signature
 ```php
-public function createChatRoom(Payloads\ChatRoomPayload $payload)
+public function createChatRoom(Payloads\ChatRoomPayload $payload, $servicename = 'conference')
 ```
 #### Usage
 ```php
@@ -86,7 +86,7 @@ Delete a chat room.
 
 #### Method signature
 ```php
-public function deleteChatRoom($roomName)
+public function deleteChatRoom($roomName, $servicename = 'conference')
 ```
 #### Usage
 ```php
@@ -98,7 +98,7 @@ Update a chat room.
 
 #### Method signature
 ```php
-public function updateChatRoom($roomName, Payloads\ChatRoomPayload $payload)
+public function updateChatRoom($roomName, Payloads\ChatRoomPayload $payload, $servicename = 'conference')
 ```
 #### Usage
 ```php
@@ -121,7 +121,7 @@ Add a new user with role to a room.
 
 #### Method signature
 ```php
-public function addUserWithRoleToChatRoom($roomName, $roles, $name)
+public function addUserWithRoleToChatRoom($roomName, $roles, $name, $servicename = 'conference')
 ```
 #### Usage
 ```php
@@ -133,7 +133,7 @@ Add a new group with role to a room.
 
 #### Method signature
 ```php
-public function addGroupWithRoleToChatRoom($roomName, $roles, $name)
+public function addGroupWithRoleToChatRoom($roomName, $roles, $name, $servicename = 'conference')
 ```
 #### Usage
 ```php
@@ -145,7 +145,7 @@ Remove a room user role.
 
 #### Method signature
 ```php
-public function deleteUserFromChatRoom($roomName, $roles, $name)
+public function deleteUserFromChatRoom($roomName, $roles, $name, $servicename = 'conference')
 ```
 #### Usage
 ```php
@@ -157,7 +157,7 @@ Remove a room group role.
 
 #### Method signature
 ```php
-public function deleteGroupFromChatRoom($roomName, $roles, $name)
+public function deleteGroupFromChatRoom($roomName, $roles, $name, $servicename = 'conference')
 ```
 #### Usage
 ```php
