@@ -3,6 +3,7 @@
 
 ### Getting started
 - [[Authentication|Authentication]]
+- [[Create an API object|Create-an-API-object]]
 
 ### Endpoints
 - [[User related REST Endpoints|User-related-REST-Endpoints]]  
