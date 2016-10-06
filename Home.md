@@ -4,7 +4,7 @@ Welcome to the **php-openfire-restapi** wiki!
 ## Documentation
 
 ### Getting started
-- [[Authentication|Authentication]] &mdash; Create an AuthenticationToken.
+- [[Authentication Token|Authentication-Token]] &mdash; Create an AuthenticationToken.
 - [[Create an API object|Create-an-API-object]] &mdash; Create an API object to manage Openfire Server.
 
 ### Endpoints
