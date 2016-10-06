@@ -5,6 +5,7 @@ Welcome to the **php-openfire-restapi** wiki!
 
 ### Getting started
 - [[Authentication|Authentication]] &mdash; Create an AuthenticationToken.
+- [[Create an API object|Create-an-API-object]] &mdash; Create an API object to manage Openfire Server.
 
 ### Endpoints
 - [[User related REST Endpoints|User-related-REST-Endpoints]] &mdash; Manage users.
