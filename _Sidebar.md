@@ -2,7 +2,7 @@
 [[Home|]]
 
 ### Getting started
-- [[Authentication|Authentication]]
+- [[Authentication Token|Authentication-Token]]
 - [[Create an API object|Create-an-API-object]]
 
 ### Endpoints
