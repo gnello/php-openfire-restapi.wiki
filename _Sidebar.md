@@ -1,5 +1,9 @@
 ## Documentation  
 [[Home|]]
+
+### Getting started
+- [[Authentication|Authentication]]
+
 ### Endpoints
 - [[User related REST Endpoints|User-related-REST-Endpoints]]  
 - [[Chat room related REST Endpoints|Chat-room-related-REST-Endpoints]]  
