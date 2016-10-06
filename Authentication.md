@@ -1,5 +1,3 @@
-## Authentication
-
 All REST Endpoint are secured and must be authenticated. 
 To authenticate with **php-openfire-rest-api** you should create an **AuthenticationToken** object, then you should pass it to the API constructor.
 
