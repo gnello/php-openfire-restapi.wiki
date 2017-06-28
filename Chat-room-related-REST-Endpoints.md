@@ -113,7 +113,7 @@ $payload->setCanAnyoneDiscoverJID(true);
 $payload->setCanOccupantsChangeSubject(true);
 $payload->setPassword('12345');
 
-$result = $api->ChatRooms()->updateChatRoom('myfirstchatroom', payload);
+$result = $api->ChatRooms()->updateChatRoom('myfirstchatroom', $payload);
 ```
 
 ## Add user with role to chat room
