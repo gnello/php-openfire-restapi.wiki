@@ -67,7 +67,7 @@ public function createChatRoom(Payloads\ChatRoomPayload $payload, $servicename =
 ```
 #### Usage
 ```php
-$payload = new \Gnello\OpenFireRestAPI\Payload\ChatRoom();
+$payload = $api->Payloads()->createChatRoomPayload();
 
 $payload->setRoomName('myfirstchatroom');
 $payload->setNaturalName('my_first_chat_room');
@@ -78,7 +78,7 @@ $payload->setCanAnyoneDiscoverJID(false);
 $payload->setCanOccupantsChangeSubject(false);
 $payload->setPassword('12345');
 
-$result = $api->ChatRooms()->createChatRoom(payload);
+$result = $api->ChatRooms()->createChatRoom($payload);
 ```
 
 ## Delete a chat room
