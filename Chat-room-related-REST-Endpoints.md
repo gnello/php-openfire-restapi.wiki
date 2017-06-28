@@ -102,7 +102,7 @@ public function updateChatRoom($roomName, Payloads\ChatRoomPayload $payload, $se
 ```
 #### Usage
 ```php
-$payload = new \Gnello\OpenFireRestAPI\Payload\ChatRoom();
+$payload = $api->Payloads()->createChatRoomPayload();
 
 $payload->setRoomName('myfirstchatroom_modified');
 $payload->setNaturalName('my_first_chat_room_modified');
